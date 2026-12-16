@@ -12,8 +12,8 @@ Use it to build supplier sourcing tools, B2B price monitoring, product research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Alibaba Product API](#alibaba-product-api) | `/v2/alibaba/product` | 2 | Scrape a single Alibaba product page from its URL or numeric product ID |
-| [Alibaba Search API](#alibaba-search-api) | `/v2/alibaba/search` | 1 | Scrape Alibaba search results from a keyword or a full search URL |
+| [Alibaba Product API](#alibaba-product-api) | `/v2/alibaba/product` | 200 | Scrape a single Alibaba product page from its URL or numeric product ID |
+| [Alibaba Search API](#alibaba-search-api) | `/v2/alibaba/search` | 100 | Scrape Alibaba search results from a keyword or a full search URL |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Scrape a single Alibaba product page from its URL or numeric product ID: title, images, price range, quantity price tiers, supplier, attributes and trade data (sales volume, lead time).
 
-`GET | POST https://api.piloterr.com/v2/alibaba/product` · **2 credits per request** · [Full reference](https://www.piloterr.com/library/alibaba-product)
+`GET | POST https://api.piloterr.com/v2/alibaba/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/alibaba-product)
 
 ### Request parameters
 
@@ -230,7 +230,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape Alibaba search results from a keyword or a full search URL: 20 listings per page with title, price range, MOQ, supplier, rating, reviews and sold count, plus pagination metadata.
 
-`GET | POST https://api.piloterr.com/v2/alibaba/search` · **1 credit per request** · [Full reference](https://www.piloterr.com/library/alibaba-search)
+`GET | POST https://api.piloterr.com/v2/alibaba/search` · **100 credits per request** · [Full reference](https://www.piloterr.com/library/alibaba-search)
 
 ### Request parameters
 
@@ -414,7 +414,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-The Product endpoint costs **2 credits** per request and the Search endpoint **1 credit** per request. See the [Piloterr website](https://www.piloterr.com) for plans.
+The Product endpoint costs **200 credits** per request and the Search endpoint **100 credits** per request. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### Can I scrape localized Alibaba sites?
 
